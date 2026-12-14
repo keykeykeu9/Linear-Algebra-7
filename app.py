@@ -168,6 +168,27 @@ st.markdown("""
   background-attachment: fixed !important;
 }
 .footer {background: rgba(255,255,255,.75) !important;}
+/* ---- always readable text (even if the phone/browser is in dark mode) ---- */
+.stApp [data-testid="stMarkdownContainer"] p, .stApp [data-testid="stMarkdownContainer"] li,
+.stApp [data-testid="stMarkdownContainer"] h1, .stApp [data-testid="stMarkdownContainer"] h2,
+.stApp [data-testid="stMarkdownContainer"] h3, .stApp [data-testid="stCaptionContainer"],
+.stApp [data-testid="stCaptionContainer"] p, .stApp [data-testid="stMetricValue"],
+.stApp [data-testid="stMetricLabel"] p, .stApp .katex {color: #10223F !important;}
+.stApp [data-testid="stCaptionContainer"], .stApp [data-testid="stCaptionContainer"] p {color: #4A5B78 !important;}
+/* ---- phone layout ---- */
+@media (max-width: 700px) {
+  .block-container {padding-left: .7rem !important; padding-right: .7rem !important;}
+  .st-key-navbar {margin: 0 -.7rem 1rem -.7rem !important; padding: .5rem .7rem !important;}
+  .hero {padding: 2rem 1.3rem 4.2rem 1.3rem !important; border-radius: 30px 30px 30px 8px !important;}
+  .hero .title {font-size: 2.1rem !important;}
+  .hero .sub {font-size: .95rem;}
+  .hero-in {flex-direction: column; align-items: flex-start;}
+  .hero .logo img {height: 70px;}
+  .pbanner {padding: 1.3rem 1.2rem; border-radius: 30px 10px 30px 10px;}
+  .pb-icon {width: 54px; height: 54px; font-size: 1.8rem;}
+  .pb-title {font-size: 1.35rem;}
+  .st-key-card_vec, .st-key-card_trf, [class*="st-key-box_"] {padding: .8rem .8rem;}
+}
 </style>
 """, unsafe_allow_html=True)
 
